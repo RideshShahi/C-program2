@@ -1,19 +1,16 @@
 #include<stdio.h>
 int main(){
-int mark;
-printf("Enter the mark obtained");
-scanf("%d",&mark);
-if(mark>=80){
-printf("The student has scored distincion");
+int num;
+printf("Enter the value of num");
+scanf("%d",&num);
+if(num>0){
+printf("The number is positive");
 }
-else if(mark>=60){
-printf("The student has scored first division");
-}
-else if(mark>=40){
-printf("The student is passed");
+else if (num<0){
+printf("The number is negative");
 }
 else{
-printf("The student is failed");
+printf("The number is zero");
 }
 return 0;
 }
