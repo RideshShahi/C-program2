@@ -16,4 +16,4 @@ else{
 printf("The number is not divisible by 2 and 3");
 }
 return 0;
-}s
+}
