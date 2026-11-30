@@ -6,6 +6,6 @@ scanf("%d",&n);
 n+=10;
 n-=5;
 n*=2;
-printf("The final value is %d",n);
+printf("The final value is %2d",n);
 return 0 ;
 }

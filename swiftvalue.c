@@ -7,6 +7,6 @@ temp=a;
 a=b;
 b=c;
 c=temp;
-printf("After swift:%d %d %d",a,b,c);
+printf("After shift:%d %d %d",a,b,c);
 return 0;
 }
